@@ -1,1 +1,1 @@
-# HomeAutomaton_mobilos_alkalmazas_szakdolgozat_2026
+# HomeAutomaton mobilos alkalmazás szakdolgozat 2026
